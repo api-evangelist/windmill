@@ -72,7 +72,7 @@ Windmill is an open-source developer platform and workflow engine for turning sc
 
 Everything profiled for Windmill is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/windmill/](https://apis.io/providers/windmill/)** — or go straight to one of the APIs or properties below.
 
-### APIs (59)
+### APIs (67)
 
 - [Windmill Admin API](https://apis.io/apis/windmill/windmill-admin-api/) — The admin API from Windmill — 6 operation(s) for admin.
 - [Windmill Agent Workers API](https://apis.io/apis/windmill/windmill-agent-workers-api/) — The agent_workers API from Windmill — 5 operation(s) for agent_workers.
@@ -132,7 +132,15 @@ Everything profiled for Windmill is published on APIs.io rather than in this rep
 - [Windmill Workspace Dependencies API](https://apis.io/apis/windmill/windmill-workspace-dependencies-api/) — The workspace_dependencies API from Windmill — 5 operation(s) for workspace_dependencies.
 - [Windmill Workspace Integration API](https://apis.io/apis/windmill/windmill-workspace-integration-api/) — The workspace_integration API from Windmill — 8 operation(s) for workspace_integration.
 - [Windmill OAUTH API](https://apis.io/apis/windmill/windmill-oauth-api/) — The oauth API from Windmill — 13 operation(s) for oauth.
-- [Windmill Open API](https://apis.io/apis/windmill/windmill-open-api-api/) — The Open API API from Windmill — 2 operation(s) for open api.
+- [Windmill AI API](https://apis.io/apis/windmill/windmill-ai-api/) — The ai API from Windmill, for ai.
+- [Windmill AI Evals API](https://apis.io/apis/windmill/windmill-ai-evals-api/) — The ai_evals API from Windmill, for ai_evals.
+- [Windmill Amqp Trigger API](https://apis.io/apis/windmill/windmill-amqp-trigger-api/) — The amqp_trigger API from Windmill, for amqp_trigger.
+- [Windmill Data Metric API](https://apis.io/apis/windmill/windmill-data-metric-api/) — The data_metric API from Windmill, for data_metric.
+- [Windmill Dbt API](https://apis.io/apis/windmill/windmill-dbt-api/) — The dbt API from Windmill, for dbt.
+- [Windmill Hub Publish API](https://apis.io/apis/windmill/windmill-hubpublish-api/) — The hubPublish API from Windmill, for hubpublish.
+- [Windmill Slack Agents API](https://apis.io/apis/windmill/windmill-slack-agents-api/) — The slack_agents API from Windmill, for slack_agents.
+- [Windmill Trash API](https://apis.io/apis/windmill/windmill-trash-api/) — The trash API from Windmill, for trash.
+- [Windmill Open API](https://apis.io/apis/windmill/windmill-open-api-api/) — The Open API API from Windmill, for open api.
 
 ### Published properties
 
@@ -159,20 +167,36 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Windmill Agentic Access](https://apis.io/agentic-access/windmill/windmill-agentic-access/)
 
-#### JSON Schema (10)
+#### JSON Schema (121)
 
 The data models the API reads and writes.
 
+- [AppHistory](https://apis.io/schemas/windmill/windmill-app-history/)
+- [AppWithLastVersion](https://apis.io/schemas/windmill/windmill-app-with-last-version/)
+- [AppWithLastVersionWDraft](https://apis.io/schemas/windmill/windmill-app-with-last-version-wdraft/)
+- [AssetKind](https://apis.io/schemas/windmill/windmill-asset-kind/)
+- [AssetUsageAccessType](https://apis.io/schemas/windmill/windmill-asset-usage-access-type/)
+- [AssetUsageKind](https://apis.io/schemas/windmill/windmill-asset-usage-kind/)
+- [AuditLog](https://apis.io/schemas/windmill/windmill-audit-log/)
+- [AutoscalingEvent](https://apis.io/schemas/windmill/windmill-autoscaling-event/)
+- [AwsSecretsManagerSettings](https://apis.io/schemas/windmill/windmill-aws-secrets-manager-settings/)
+- [AzureArmResource](https://apis.io/schemas/windmill/windmill-azure-arm-resource/)
+- [AzureDeleteSubscription](https://apis.io/schemas/windmill/windmill-azure-delete-subscription/)
+- [AzureKeyVaultSettings](https://apis.io/schemas/windmill/windmill-azure-key-vault-settings/)
+- [AzureListSubscriptions](https://apis.io/schemas/windmill/windmill-azure-list-subscriptions/)
+- [AzureTrigger](https://apis.io/schemas/windmill/windmill-azure-trigger/)
+- [AzureTriggerData](https://apis.io/schemas/windmill/windmill-azure-trigger-data/)
+- [Capture](https://apis.io/schemas/windmill/windmill-capture/)
+- [CaptureConfig](https://apis.io/schemas/windmill/windmill-capture-config/)
+- [CaptureTriggerKind](https://apis.io/schemas/windmill/windmill-capture-trigger-kind/)
+- [CiTestResult](https://apis.io/schemas/windmill/windmill-ci-test-result/)
+- [CompletedJob](https://apis.io/schemas/windmill/windmill-completed-job/)
 - [CompletedJob](https://apis.io/schemas/windmill/windmill-completedjob/)
-- [CreateVariable](https://apis.io/schemas/windmill/windmill-createvariable/)
-- [Flow](https://apis.io/schemas/windmill/windmill-flow/)
-- [Job](https://apis.io/schemas/windmill/windmill-job/)
-- [QueuedJob](https://apis.io/schemas/windmill/windmill-queuedjob/)
-- [Resource](https://apis.io/schemas/windmill/windmill-resource/)
-- [Schedule](https://apis.io/schemas/windmill/windmill-schedule/)
-- [Script](https://apis.io/schemas/windmill/windmill-script/)
-- [User](https://apis.io/schemas/windmill/windmill-user/)
-- [Workspace](https://apis.io/schemas/windmill/windmill-workspace/)
+- [ConcurrencyGroup](https://apis.io/schemas/windmill/windmill-concurrency-group/)
+- [Config](https://apis.io/schemas/windmill/windmill-config/)
+- [Configs](https://apis.io/schemas/windmill/windmill-configs/)
+- [CreateInput](https://apis.io/schemas/windmill/windmill-create-input/)
+- …and 96 more published on APIs.io
 
 #### JSON Structure (7)
 
@@ -238,12 +262,44 @@ Postman and Open Collection request collections.
 - [Windmill admin indexSearch API](https://apis.io/collections/windmill/open-windmill-indexsearch-api/)
 - …and 94 more published on APIs.io
 
-#### Governance rules (2)
+#### Overlays (58)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Windmill Admin Api Phrasing Overlay](https://apis.io/overlays/windmill/windmill-admin-api-phrasing-overlay/)
+- [Windmill Agent Workers Api Phrasing Overlay](https://apis.io/overlays/windmill/windmill-agent-workers-api-phrasing-overlay/)
+- [Windmill App Api Phrasing Overlay](https://apis.io/overlays/windmill/windmill-app-api-phrasing-overlay/)
+- [Windmill Asset Api Phrasing Overlay](https://apis.io/overlays/windmill/windmill-asset-api-phrasing-overlay/)
+- [Windmill Audit Api Phrasing Overlay](https://apis.io/overlays/windmill/windmill-audit-api-phrasing-overlay/)
+- [Windmill Azure Trigger Api Phrasing Overlay](https://apis.io/overlays/windmill/windmill-azure-trigger-api-phrasing-overlay/)
+- [Windmill Capture Api Phrasing Overlay](https://apis.io/overlays/windmill/windmill-capture-api-phrasing-overlay/)
+- [Windmill Concurrencygroups Api Phrasing Overlay](https://apis.io/overlays/windmill/windmill-concurrencygroups-api-phrasing-overlay/)
+- [Windmill Config Api Phrasing Overlay](https://apis.io/overlays/windmill/windmill-config-api-phrasing-overlay/)
+- [Windmill Documentation Api Phrasing Overlay](https://apis.io/overlays/windmill/windmill-documentation-api-phrasing-overlay/)
+- [Windmill Draft Api Phrasing Overlay](https://apis.io/overlays/windmill/windmill-draft-api-phrasing-overlay/)
+- [Windmill Email Trigger Api Phrasing Overlay](https://apis.io/overlays/windmill/windmill-email-trigger-api-phrasing-overlay/)
+- [Windmill Favorite Api Phrasing Overlay](https://apis.io/overlays/windmill/windmill-favorite-api-phrasing-overlay/)
+- [Windmill Flow Api Phrasing Overlay](https://apis.io/overlays/windmill/windmill-flow-api-phrasing-overlay/)
+- [Windmill Flow Conversations Api Phrasing Overlay](https://apis.io/overlays/windmill/windmill-flow-conversations-api-phrasing-overlay/)
+- [Windmill Folder Api Phrasing Overlay](https://apis.io/overlays/windmill/windmill-folder-api-phrasing-overlay/)
+- [Windmill Gcp Trigger Api Phrasing Overlay](https://apis.io/overlays/windmill/windmill-gcp-trigger-api-phrasing-overlay/)
+- [Windmill Git Sync Api Phrasing Overlay](https://apis.io/overlays/windmill/windmill-git-sync-api-phrasing-overlay/)
+- [Windmill Granular Acl Api Phrasing Overlay](https://apis.io/overlays/windmill/windmill-granular-acl-api-phrasing-overlay/)
+- [Windmill Group Api Phrasing Overlay](https://apis.io/overlays/windmill/windmill-group-api-phrasing-overlay/)
+- [Windmill Health Api Phrasing Overlay](https://apis.io/overlays/windmill/windmill-health-api-phrasing-overlay/)
+- [Windmill Helpers Api Phrasing Overlay](https://apis.io/overlays/windmill/windmill-helpers-api-phrasing-overlay/)
+- [Windmill Http Trigger Api Phrasing Overlay](https://apis.io/overlays/windmill/windmill-http-trigger-api-phrasing-overlay/)
+- [Windmill Indexsearch Api Phrasing Overlay](https://apis.io/overlays/windmill/windmill-indexsearch-api-phrasing-overlay/)
+- [Windmill Input Api Phrasing Overlay](https://apis.io/overlays/windmill/windmill-input-api-phrasing-overlay/)
+- …and 33 more published on APIs.io
+
+#### Governance rules (3)
 
 Spectral rulesets for the provider's contracts.
 
 - [Windmill — api rules](https://apis.io/rules/windmill/windmill-api-rules/)
 - [Windmill — jsonschema rules](https://apis.io/rules/windmill/windmill-jsonschema-spectral-rules/)
+- [Windmill API Rules](https://apis.io/rules/windmill/windmill-rules/)
 
 #### Security (2)
 
@@ -279,8 +335,10 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Documentation](https://www.windmill.dev/docs/intro)
 - [Getting started](https://www.windmill.dev/docs/getting_started/how_to_use_windmill)
 - [Pricing](https://www.windmill.dev/pricing)
+- [Support](https://www.windmill.dev/blog/tags/support)
 - [Changelog](https://www.windmill.dev/changelog)
 - [Blog](https://www.windmill.dev/blog)
+- [Security](https://www.windmill.dev/blog/tags/security)
 - [Trust centre](https://trust.windmill.dev)
 - [Terms of service](https://www.windmill.dev/terms_of_service)
 - [Privacy policy](https://www.windmill.dev/privacy_policy)
@@ -288,18 +346,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 55.9** — strong · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 59.2** — strong · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 66.1 |
-| Contract quality | 47.1 |
+| Discoverability | 73.2 |
+| Contract quality | 56.1 |
 | Contract governance | 13.6 |
-| Operational transparency | 26.3 |
+| Operational transparency | 28.6 |
 | Developer ergonomics | 58.3 |
-| Access clarity | 69.7 |
+| Access clarity | 74.5 |
 
-**Agent readiness 23.7** — agent-aware
+**Agent readiness 23.3** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -324,8 +382,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | — |
 | Operation Distinctiveness | mostly (partial credit) |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 24.5** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 18.6** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/windmill/](https://apis.io/providers/windmill/).
 
