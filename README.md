@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Windmill is an open-source developer platform and workflow engine for turning scripts into webhooks, workflows, and internal apps. It supports TypeScript, Python, Go, PHP, Bash, C#, SQL, and Rust, and serves as an open-source alternative to Retool, Airflow, and Temporal for building comprehensive internal tools including endpoints, workflows, and UIs.
+Windmill is an open-source, code‑first platform that lets developers build scripts, workflows, applications, AI agents and data pipelines directly in code or with AI assistance. It provides a self‑hostable orchestration engine with a rich UI, supporting many languages (TypeScript, Python, Go, PHP, Bash, C#, SQL, Rust) and integrates with databases, APIs, and cloud services. Windmill aims to replace complex internal‑tool stacks like Retool, Airflow, and Temporal, offering a unified solution for building internal tools, automations, and AI‑driven applications.
 
 **Areas:** Automation · Internal Tools · Open Source · Pro-Code-API-Composition · Scripts · Webhook · Workflow Engine · Workflows
 
@@ -167,13 +167,19 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Windmill Agentic Access](https://apis.io/agentic-access/windmill/windmill-agentic-access/)
 
-#### JSON Schema (121)
+#### JSON Schema (183)
 
 The data models the API reads and writes.
 
+- [AISessionBackup](https://apis.io/schemas/windmill/windmill-aisession-backup/)
+- [AISessionBackupPush](https://apis.io/schemas/windmill/windmill-aisession-backup-push/)
+- [AITokenUsageBucket](https://apis.io/schemas/windmill/windmill-aitoken-usage-bucket/)
+- [AITokenUsageEvent](https://apis.io/schemas/windmill/windmill-aitoken-usage-event/)
+- [AmqpTrigger](https://apis.io/schemas/windmill/windmill-amqp-trigger/)
 - [AppHistory](https://apis.io/schemas/windmill/windmill-app-history/)
 - [AppWithLastVersion](https://apis.io/schemas/windmill/windmill-app-with-last-version/)
 - [AppWithLastVersionWDraft](https://apis.io/schemas/windmill/windmill-app-with-last-version-wdraft/)
+- [AssetGraph](https://apis.io/schemas/windmill/windmill-asset-graph/)
 - [AssetKind](https://apis.io/schemas/windmill/windmill-asset-kind/)
 - [AssetUsageAccessType](https://apis.io/schemas/windmill/windmill-asset-usage-access-type/)
 - [AssetUsageKind](https://apis.io/schemas/windmill/windmill-asset-usage-kind/)
@@ -190,13 +196,7 @@ The data models the API reads and writes.
 - [CaptureConfig](https://apis.io/schemas/windmill/windmill-capture-config/)
 - [CaptureTriggerKind](https://apis.io/schemas/windmill/windmill-capture-trigger-kind/)
 - [CiTestResult](https://apis.io/schemas/windmill/windmill-ci-test-result/)
-- [CompletedJob](https://apis.io/schemas/windmill/windmill-completed-job/)
-- [CompletedJob](https://apis.io/schemas/windmill/windmill-completedjob/)
-- [ConcurrencyGroup](https://apis.io/schemas/windmill/windmill-concurrency-group/)
-- [Config](https://apis.io/schemas/windmill/windmill-config/)
-- [Configs](https://apis.io/schemas/windmill/windmill-configs/)
-- [CreateInput](https://apis.io/schemas/windmill/windmill-create-input/)
-- …and 96 more published on APIs.io
+- …and 158 more published on APIs.io
 
 #### JSON Structure (7)
 
